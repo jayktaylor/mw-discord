@@ -1,0 +1,38 @@
+{
+	"@metadata": {
+		"authors": [
+			"Saraiki",
+			"Tauqeerkhansurani"
+		]
+	},
+	"discord-desc": "جݙاں کجھ واقعے تھیندن تاں Discord چینل کوں پیغام بھیجیندے",
+	"discord-talk": "ڳ",
+	"discord-contribs": "و",
+	"discord-diff": "فرق",
+	"discord-minor": "(m)",
+	"discord-msg-page-edited": "$1 $2 $3 $4 وچ تبدیلی کیتی",
+	"discord-msg-page-created": "$1 $2 $3 $4 بݨایا",
+	"discord-msg-page-deleted": "$1 $2 $3 مٹایا ($4 نظر ثانیاں مٹائیاں ڳئیاں)",
+	"discord-msg-page-undeleted-revs": "نظر ثانیاں کیتے",
+	"discord-msg-page-undeleted": "$1 $2 $3 $4 دی مٹاوݨ واپس کیتی",
+	"discord-msg-rev-visibility-changed": "$1 $3 تے $2 نظر ثانیاں دی ݙکھاوݨ بدلی",
+	"discord-msg-page-protect": "$1 $2 $3 دی حفاظت بدلی ($4)",
+	"discord-msg-page-moved": "$1 $2 کوں $3 $4 $5 تے گھن ڳیا",
+	"discord-msg-user-registered": "$1 درج تھیا",
+	"discord-msg-user-block-timeformat": "d F Y H:i",
+	"discord-msg-user-block": "$1 $2 کوں روکیا $3 ($4)",
+	"discord-msg-user-block-partial": "$1 $2 کوں جزوی طور تے روکیا $3 ($4)",
+	"discord-msg-user-unblock": "$1 $2 دی روک ہٹائی",
+	"discord-msg-user-groups-changed": "$1 $2 دے حقوق وٹائے $3 ($4) ($5)",
+	"discord-msg-file-upload-new": "نواں ورژن",
+	"discord-msg-file-upload": "$1 $2 $3 $4 اپ لوڈ کیتا ($5، $6x$7، $8)",
+	"discord-msg-file-delete": "$1 فائل $2 $3 دا ہک ورژن مٹایا",
+	"discord-msg-file-undelete": "$1 فائل $2 $3 دے کجھ ورژن واپس کیتے",
+	"discord-msg-import": "$1 $2 درآمد کیتا ($4/$3 نظر ثانیاں درآمد کیتیاں)",
+	"discord-msg-page-merge": "$1 نظر ثانیاں $2 توں $3 وچ ملائیاں",
+	"discord-msg-ext-approvedrevs-approved": "$1 ورتݨ آلے $4 توں $2 دی نویں نظر ثانی (نظر ثانی $3) منظور کیتی",
+	"discord-msg-ext-approvedrevs-unapproved": "$1 $2 دی منظور شدہ نظر ثانی دی منظوری واپس گھدی",
+	"discord-msg-ext-approvedrevs-approved-file": "$1 $2 دی نویں فائل نظر ثانی ($3) ورتݨ آلے $4 توں منظور کیتی",
+	"discord-msg-ext-approvedrevs-unapproved-file": "$1 $2 دی منظور شدہ فائل نظر ثانی دی منظوری واپس گھدی",
+	"discord-msg-user-rename": "$1 ورتکار $2 دا ناں وٹا تے $3 کر ݙتا"
+}
